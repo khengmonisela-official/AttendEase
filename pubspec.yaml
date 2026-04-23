@@ -1,0 +1,57 @@
+name: attendease_pro
+description: "A professional attendance management system."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.5+1
+  intl: ^0.20.2
+  google_fonts: ^8.0.1
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.2.1
+  http: ^1.6.0
+  flutter_native_splash: ^2.4.4
+  shared_preferences: ^2.5.4
+  # --- ADDED FOR FIREBASE ---
+  # firebase_core: ^3.11.0
+  # firebase_auth: ^5.4.1
+  # cloud_firestore: ^5.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # Keep this here
+  flutter_launcher_icons: ^0.13.1
+
+
+# This must be at the same indentation level as 'flutter:' or 'dependencies:'
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/logo.png"
+  adaptive_icon_foreground: "assets/images/logo.png" # Fixed path to match your assets
+  adaptive_icon_background: "#FFFFFF"
+  # adaptive_icon_foreground_inset: 16
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/images/profile.jpg
+
+
+
+# Add this configuration at the bottom of pubspec.yaml
+flutter_native_splash:
+  color: "#ffffff"
+  image: "assets/images/logo.png"
+  # branding: "assets/images/branding_text.png" # The file I just made for you!
+  android_12:
+    image: "assets/images/logo.png"
+    icon_background_color: "#ffffff"

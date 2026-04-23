@@ -1,0 +1,32 @@
+
+lib/
+├── main.dart                 <-- Entry point (Providers setup)
+├── models/
+│   └── history_item.dart     <-- Data model (API ready)
+├── providers/
+│   ├── auth_provider.dart    <-- Login logic
+│   └── attendance_provider.dart <-- Attendance & Leave logic
+├── screens/
+│   ├── login_screen.dart     <-- Uses InputField & CustomButton
+│   ├── main_layout.dart      <-- Bottom Navigation (IndexedStack)
+│   ├── dashboard_screen.dart <-- Uses HistoryCard
+│   ├── leave_screen.dart     <-- Uses InputField & CustomButton
+│   ├── history_screen.dart   <-- Uses HistoryCard
+│   └── profile_screen.dart   <-- Uses InputField (Disabled)
+├── theme/
+│   └── app_colors.dart       <-- Centralized Colors
+└── widgets/
+    ├── custom_button.dart    <-- Reusable Button
+    ├── history_card.dart     <-- Reusable List Item
+    └── input_field.dart      <-- Reusable Text Field
+
+
+
+
+# Project Structure
+# lib/
+# ├── models/         # JSON-ready data models
+# ├── providers/      # State logic (Mock API)
+# ├── screens/        # UI Screens (Login, Dashboard, Leaves, History)
+# ├── widgets/        # Reusable components (HistoryCard, InputFields)
+# └── theme/          # Centralized AppColors
